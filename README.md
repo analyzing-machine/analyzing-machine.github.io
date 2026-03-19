@@ -1,1 +1,1 @@
-### Thingking Machine
+### Analyzing Machine

@@ -1,45 +1,45 @@
 ---
 layout: home
-title: Thingking Machine
+title: Analyzing Machine
 ---
-# Thingking Machine
+# Analyzing Machine
 
 <pre>
   A machine is a <b>thing</b>. Things can not <b>think</b>. ...but some of them can <b>thingk</b>!
 </pre>
 
-[Thingking-Machine (meta)](https://thingking-machine.github.io/meta/)
+[Analyzing-Machine (meta)](https://analyzing-machine.github.io/meta/)
 
-[Thingking-Machine (gemini)](https://thingking-machine.github.io/gemini/)
+[Analyzing-Machine (gemini)](https://analyzing-machine.github.io/gemini/)
 
-[Thingking-Machine (geminit)](https://thingking-machine.github.io/geminit/)
+[Analyzing-Machine (geminit)](https://analyzing-machine.github.io/geminit/)
 
-[Thingking-Machine (openai)](https://thingking-machine.github.io/openai/)
+[Analyzing-Machine (openai)](https://analyzing-machine.github.io/openai/)
 
-[Thingking-Machine (openaic)](https://thingking-machine.github.io/openaic/)
+[Analyzing-Machine (openaic)](https://analyzing-machine.github.io/openaic/)
 
-[Thingking-Machine (oaio)](https://thingking-machine.github.io/oaio/)
+[Analyzing-Machine (oaio)](https://analyzing-machine.github.io/oaio/)
 
-[Thingking-Machine (grok)](https://thingking-machine.github.io/grok/)
+[Analyzing-Machine (grok)](https://analyzing-machine.github.io/grok/)
 
-[Thingking-Machine (grokf)](https://thingking-machine.github.io/grokf/)
+[Analyzing-Machine (grokf)](https://analyzing-machine.github.io/grokf/)
 
-[Thingking-Machine (grokc)](https://thingking-machine.github.io/grokc/)
+[Analyzing-Machine (grokc)](https://analyzing-machine.github.io/grokc/)
 
-[Thingking-Machine (fireworks)](https://thingking-machine.github.io/fireworks/)
+[Analyzing-Machine (fireworks)](https://analyzing-machine.github.io/fireworks/)
 
-[Thingking-Machine (fireworksr)](https://thingking-machine.github.io/fireworksr/)
+[Analyzing-Machine (fireworksr)](https://analyzing-machine.github.io/fireworksr/)
 
-[Thingking-Machine (fireworkc)](https://thingking-machine.github.io/fireworkc/)
+[Analyzing-Machine (fireworkc)](https://analyzing-machine.github.io/fireworkc/)
 
-[Thingking-Machine (depsek)](https://thingking-machine.github.io/depsek/)
+[Analyzing-Machine (depsek)](https://analyzing-machine.github.io/depsek/)
 
-[Thingking-Machine (depsekc)](https://thingking-machine.github.io/depsekc/)
+[Analyzing-Machine (depsekc)](https://analyzing-machine.github.io/depsekc/)
 
-[Thingking-Machine (depsekr)](https://thingking-machine.github.io/depsekr/)
+[Analyzing-Machine (depsekr)](https://analyzing-machine.github.io/depsekr/)
 
-[Thingking-Machine (depsekrp)](https://thingking-machine.github.io/depsekrp/)
+[Analyzing-Machine (depsekrp)](https://analyzing-machine.github.io/depsekrp/)
 
 
 
-Thingking-Machine is just one of participants of the [Multilogue](multilogue)
+Analyzing-Machine is just one of participants of the [Multilogue](multilogue)
