@@ -14,7 +14,9 @@ title: Analyzing Machine
 
 [Analyzing-Machine (fireworksr)](https://analyzing-machine.github.io/fireworksr/)
 
-[Analyzing-Machine (depsekrp)](https://analyzing-machine.github.io/depsekrp/)
+[Analyzing-Machine (depsekr)](https://analyzing-machine.github.io/depsekr/)
+
+[Analyzing-Machine (chinfrp)](https://analyzing-machine.github.io/chinfrp/)
 
 
 
